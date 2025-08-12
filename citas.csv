@@ -1,0 +1,6 @@
+ID_citas,fecha,tratamiento,id_CENTROMEDICO,id_medico,id_pacientes
+1,2025/05/07,Consulta General,1,1,1
+2,2025/08/07,Vacunacion,2,2,2
+3,2025/03/09,Examen Sangre,1,1,1
+4,2025/01/02,Terapia Fisica,3,1,1
+5,2025/09/04,Radiografia,4,2,4

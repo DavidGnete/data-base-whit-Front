@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRUD Dinámico</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="mb-0 text-primary">CRUD - <span id="tablaTitulo">Citas</span></h2>
+        <button id="abrirModal" class="btn btn-success">
+            <i class="bi bi-plus-circle"></i> Agregar Registro
+        </button>
+    </div>
+
+    <ul id="lista" class="list-group shadow-sm"></ul>
+</div>
+
+<!-- Modal CRUD -->
+<div class="modal fade" id="modalCRUD" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Formulario</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="idRegistro">
+                <div class="mb-3">
+                    <label class="form-label">Campo 1</label>
+                    <input type="text" id="campo1" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Campo 2</label>
+                    <input type="text" id="campo2" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Campo 3</label>
+                    <input type="text" id="campo3" class="form-control">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="btnEliminar" class="btn btn-danger me-auto" style="display:none">
+                    <i class="bi bi-trash"></i> Eliminar
+                </button>
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button id="btnGuardar" class="btn btn-primary">
+                    <i class="bi bi-save"></i> Guardar
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS y tu script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
